@@ -9,7 +9,11 @@ redirect_from:
 - /about.html
 
 ---
-I am a PhD student at Northeastern University, advised by Prof. [Weiyan Shi](https://wyshi.github.io/). I also work closely with Prof. [David Bau](https://baulab.info/). I was a scholar in the [MATS](https://www.matsprogram.org/) program, working on reasoning at Prof. [Dawn Song](https://dawnsong.io/)'s Lab. I obtained my Master's degree in Computer Science at UMass Amherst where I was lucky to be advised by Prof. [Andrew McCallum](https://people.cs.umass.edu/~mccallum/) and Prof. [Hong Yu](https://www.cics.umass.edu/faculty/directory/hong_yu). I finished my undergraduate study in Computer Science at HKUST.
+
+<p>I am <mark>actively looking for 2027 internships!</mark></p>
+
+
+I am a PhD student at Northeastern University, advised by Prof. [Weiyan Shi](https://wyshi.github.io/). I also work closely with Prof. [David Bau](https://baulab.info/). I was a scholar in the [MATS](https://www.matsprogram.org/) program, working on reasoning at Prof. [Dawn Song](https://dawnsong.io/)'s Lab. I obtained my Master's degree in Computer Science at UMass Amherst where I was lucky to be advised by Prof. [Andrew McCallum](https://people.cs.umass.edu/~mccallum/) and Prof. [Hong Yu](https://www.cics.umass.edu/faculty/directory/hong_yu). I finished my undergraduate study in Computer Science at HKUST and interned as [IDEA] (https://www.idea.edu.cn/).
 
 My goal is to understand the science of foundation models to control and improve them for trustworthy AI. I mainly use tools from interpretability, with a particular interest in the latent space of models.
 
@@ -20,7 +24,8 @@ My goal is to understand the science of foundation models to control and improve
 <li><strong>In-Context Learning:</strong> how models learn from context ({% include ref.html id="icl-memory" %}); what makes prompts and demonstrations effective ({% include ref.html id="icl-teachers" %}).</li>
 </ul>
 
-Feel free to [email me](mailto:zhao.jiach@northeastern.edu) if you would like to collaborate. 
+Feel free to [email me](mailto:zhao.jiach@northeastern.edu).  
+
 
 ## News
 
