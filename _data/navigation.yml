@@ -15,3 +15,6 @@ main:
   - title: "Main Page"
     url: /about/
 
+
+  - title: "CV"
+    url: /files/cv.pdf
