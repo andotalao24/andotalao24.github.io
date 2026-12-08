@@ -88,6 +88,9 @@
 
 - year: 2024
   title: "Adaptive Fusion of Deep Learning with Statistical Anatomical Knowledge for Robust Patella Segmentation from CT Images"
+  id: patella
+  short: "Patella Segmentation"
+  venue_full: "IEEE Journal of Biomedical and Health Informatics"
   authors: "Jiachen Zhao, Tianshu Jiang, Yi Lin, Justin Chan, Ping-Keung Lewis Chan, Chunyi Wen, Hao Chen"
   venue: IEEE JBHI
   venue_detail: "IEEE Journal of Biomedical and Health Informatics"
