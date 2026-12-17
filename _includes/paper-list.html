@@ -1,9 +1,12 @@
 {%- assign me = include.me | default: "Jiachen Zhao" -%}
 {%- assign me_html = '<span class="paper__me">' | append: me | append: '</span>' -%}
-<div class="papers">
+{%- comment -%} Years before `fold_before` go under a collapsed "Earlier publications" toggle. {%- endcomment -%}
+{%- assign fold_before = include.fold_before | default: 2024 | plus: 0 -%}
 {%- assign years = site.data.papers | group_by: "year" -%}
+{%- assign recent = "" -%}{%- assign older = "" -%}{%- assign older_min = "" -%}{%- assign older_max = "" -%}
 {%- for year in years -%}
-<section class="papers__year"><h3 class="papers__year-label">{{ year.name }}</h3><ol class="papers__list">
+{%- assign y = year.name | plus: 0 -%}
+{%- capture block -%}<section class="papers__year"><h3 class="papers__year-label">{{ year.name }}</h3><ol class="papers__list">
 {%- for p in year.items -%}
 <li class="paper"><span class="paper__venue">{{ p.venue }}</span><div class="paper__body">
 {%- if p.links -%}<a class="paper__title" href="{{ p.links[0].url }}">{{ p.title }}</a>{%- else -%}<span class="paper__title">{{ p.title }}</span>{%- endif -%}
@@ -15,6 +18,20 @@
 {%- if p.tldr -%}<details class="paper__tldr"><summary>TL;DR</summary><p>{{ p.tldr | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></details>{%- endif -%}
 </div></div></li>
 {%- endfor -%}
-</ol></section>
+</ol></section>{%- endcapture -%}
+{%- if y < fold_before -%}
+{%- assign older = older | append: block -%}
+{%- if older_max == "" -%}{%- assign older_max = y -%}{%- endif -%}
+{%- assign older_min = y -%}
+{%- else -%}
+{%- assign recent = recent | append: block -%}
+{%- endif -%}
 {%- endfor -%}
+<div class="papers">
+{{- recent -}}
+{%- if older != "" -%}
+<details class="papers__older"><summary>Earlier publications ({{ older_min }}{% if older_min != older_max %}&ndash;{{ older_max }}{% endif %})</summary>
+{{- older -}}
+</details>
+{%- endif -%}
 </div>

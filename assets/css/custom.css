@@ -202,7 +202,8 @@ mark.act--3 { background: rgba(var(--act), 0.34); }
 
 .news__text strong { font-weight: 600; }
 
-.news__older summary {
+.news__older summary,
+.papers__older summary {
   cursor: pointer;
   font-family: var(--font-mono);
   font-size: 0.8em;
@@ -210,10 +211,16 @@ mark.act--3 { background: rgba(var(--act), 0.34); }
   margin-top: 0.6em;
   list-style: none;
 }
-.news__older summary::-webkit-details-marker { display: none; }
-.news__older summary::before { content: "+ "; }
-.news__older[open] summary::before { content: "\2212  "; }
-.news__older summary:hover { color: var(--ink); }
+.news__older summary::-webkit-details-marker,
+.papers__older summary::-webkit-details-marker { display: none; }
+.news__older summary::before,
+.papers__older summary::before { content: "+ "; }
+.news__older[open] summary::before,
+.papers__older[open] summary::before { content: "\2212  "; }
+.news__older summary:hover,
+.papers__older summary:hover { color: var(--ink); }
+.papers__older { border-top: 1px solid var(--rule); margin-top: 1.1em; padding-top: 0.5em; }
+.papers__older summary { margin-top: 0; }
 
 /* ---------- publications ---------- */
 
