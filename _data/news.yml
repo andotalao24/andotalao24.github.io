@@ -2,6 +2,9 @@
 # `date` is displayed as-is; `text` supports Markdown.
 # The first `news_visible` items (set in _pages/about.md) are shown; the rest fold under "Older news".
 
+- date: Dec 2026
+  text: "**[The Persona Hierarchy Model](https://arxiv.org/abs/2610.09384)** was accepted to **ICLR 2027**."
+
 - date: Sep 2026
   text: "Gave a [talk](https://andotalao24.github.io/files/talk-meta-chat-template-tokens.pdf) at **Meta** on how chat-template tokens shape AI safety."
 

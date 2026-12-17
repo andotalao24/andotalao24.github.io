@@ -12,9 +12,9 @@
   title: "The Persona Hierarchy Model: Understanding Contextual Generalization in Fine-Tuning LLMs"
   id: persona
   short: "Persona Hierarchy"
-  venue_full: "Preprint, 2026"
+  venue_full: "International Conference on Learning Representations (ICLR), 2027"
   authors: "Jiachen Zhao, Zhengxuan Wu, David Bau, Weiyan Shi"
-  venue: Preprint
+  venue: ICLR 2027
   links:
     - label: arXiv
       url: https://arxiv.org/pdf/2610.09384
