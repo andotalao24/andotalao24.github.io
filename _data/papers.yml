@@ -3,7 +3,7 @@
 #   venue:        short label shown as a tag (e.g. "NeurIPS 2026")
 #   venue_full:   optional; full venue shown when hovering a citation (defaults to venue)
 #   venue_detail: optional longer description shown after the authors
-#   authors:      "Jiachen Zhao" is bolded automatically; use * for equal contribution
+#   authors:      "Jiachen Zhao" is bolded automatically; use * for equal contribution, † for equal advising
 #   links:        list of {label, url}; the first one is treated as the main link
 #   note:         optional one-liner (Markdown) for press, awards, etc.
 #   tldr:         optional TL;DR (Markdown)
@@ -33,7 +33,7 @@
   title: "Can Aha Moments Be Fake? Identifying True and Decorative Thinking Steps in Chain-of-Thought"
   id: aha
   short: "Aha Moments"
-  authors: "Jiachen Zhao*, Yiyou Sun*, Weiyan Shi, Dawn Song"
+  authors: "Jiachen Zhao*, Yiyou Sun*, Weiyan Shi†, Dawn Song†"
   venue: EMNLP 2026 Findings
   links:
     - label: arXiv

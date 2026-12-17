@@ -35,7 +35,7 @@ Feel free to [email me](mailto:zhao.jiach@northeastern.edu).
 
 {% include paper-list.html %}
 
-<p class="papers__legend">* Equal contribution</p>
+<p class="papers__legend">* Equal contribution &nbsp;·&nbsp; † Equal advising</p>
 
 ## Academic service
 
